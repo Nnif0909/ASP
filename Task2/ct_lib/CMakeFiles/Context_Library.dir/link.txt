@@ -1,0 +1,2 @@
+/usr/bin/ar cr libContext_Library.a CMakeFiles/Context_Library.dir/context.s.o 
+/usr/bin/ranlib libContext_Library.a
